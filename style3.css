@@ -1,0 +1,43 @@
+body{
+    background-color: antiquewhite;
+}
+
+#par1{
+    color: blue;
+    background-color: brown;
+    font-size: 26px;
+    padding-bottom: 20px;
+    text-align: center;
+    
+    
+}
+#par2{
+    color: blueviolet;
+    font-size: 23px;
+    background-color: aqua;
+    padding: 20px;
+    text-align: end;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+#par3{
+    background-color: cadetblue;
+    background: goldenrod;
+    padding: 20px;
+    border: 8px greenyellow dotted;
+}
+
+#insidetext{
+    color: rgb(229, 8, 27);
+}
+.mypar{
+    background-color: rgb(170, 156, 156);
+    color: crimson;
+    font-size: 24px;
+    background-color: rgb(209, 48, 188);
+    padding: 12px;
+} 
+.div{
+    color: springgreen;
+    background-color: blue;
+    text-decoration: wavy;font-size: 20px;

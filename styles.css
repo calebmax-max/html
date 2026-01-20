@@ -1,0 +1,68 @@
+body{
+    background-color: beige;
+}
+h1{
+    background-color: rgb(27, 200, 200);
+    font-size: 55ox;
+    color: blueviolet;
+    letter-spacing: 12px;
+    word word-spacing: 20px;
+    text-align:center;
+    text-transform:uppercase;
+
+
+
+}
+
+
+p{
+    font-size: 20px;
+    text-align: center;
+    font-weight: 300;
+    word-spacing: 8px;
+    text-decoration: overline;
+
+}
+h2{
+    border-top: 5px black solid;
+    border-right: 5px red double;
+    border-bottom: 5px deepskyblue groove;
+    border-left: 5px blue dotted;
+
+    /* padding: 50px; */
+    padding-top: 30px;
+    padding-right: 50px;
+    padding-bottom: 30px;
+    padding-left: 50px;
+
+    /* margin */
+    /* margin: 70px; */
+    margin-top: 40px;
+    margin-right: 50px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    
+
+
+}
+
+a{
+    text-decoration: none;
+    font-size: 20px;
+    background-color: chartreuse;
+    color: rgb(174, 28, 28);
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+a:hover{
+
+    background-color: deeppink;
+    color: blue;
+}
+
+h1:hover{
+    background-color: rgb(26, 255, 0);
+    color: darkcyan;
+}
